@@ -8,11 +8,11 @@ comments:   false
 
 ![SAD WINNITRON LAUNCHER]({{site.url}}/images/posts/sad_launcher.gif)
 
-# [JUST GET THE LAUNCHER HERE!](https://codeberg.org/seratari/winnitool/releases)
+# [JUST GET THE LAUNCHER HERE!](https://codeberg.org/seratari/winnitron-launcher/releases)
 
 After years of neglect, someone has had _ENOUGH_ and rebuilt the Winnitron Launcher from the ground up in Godot!!
 
-SeraFeliT over on Codeberg has been putting in the elbow grease and really making the launcher shine. 
+Sera over on Codeberg has been putting in the elbow grease and really making the launcher shine. 
 
 * It supports Linux
 * has it's own WinniTOOL for easily making your game's metadata
