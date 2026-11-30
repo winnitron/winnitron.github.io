@@ -12,7 +12,7 @@ comments:   false
 
 After years of neglect, someone has had _ENOUGH_ and rebuilt the Winnitron Launcher from the ground up in Godot!!
 
-Serateri over on Codeberg has been putting in the elbow grease and really making the launcher shine. 
+SeraFeliT over on Codeberg has been putting in the elbow grease and really making the launcher shine. 
 
 * It supports Linux
 * has it's own WinniTOOL for easily making your game's metadata
